@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Jungle
+comment1.params=
+comment1.target=Jungle()
+comment10.params=
+comment10.target=int[]\ getRandomTwoLanes()
+comment11.params=
+comment11.target=int\ getBananasEaten()
+comment2.params=
+comment2.target=void\ showStartScreen()
+comment3.params=
+comment3.target=void\ clearStartScreen()
+comment4.params=
+comment4.target=void\ prepare()
+comment5.params=
+comment5.target=void\ act()
+comment6.params=
+comment6.target=void\ bananaEaten()
+comment7.params=
+comment7.target=void\ spawnBanana()
+comment8.params=
+comment8.target=void\ winGame()
+comment9.params=
+comment9.target=void\ loseGame()
+numComments=12
